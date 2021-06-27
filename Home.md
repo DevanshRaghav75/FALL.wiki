@@ -90,6 +90,8 @@ Testing for open redirect bugs by setting the following options:
 
 option: ```8```
 
+Scanning open ports by setting the following options: 
+
 ```port scanner
 [>] SET: 8
 [>] Target: 192.168.x.x
